@@ -1,4 +1,4 @@
-const CACHE = "fukuoka-trip-v101";
+const CACHE = "fukuoka-trip-v102";
 const baseUrl = new URL("./", self.registration.scope);
 const assetUrl = (path) => new URL(path, baseUrl).toString();
 const STATIC_FILES = [
@@ -12,9 +12,9 @@ const STATIC_FILES = [
   assetUrl("guides/jr-hakata-hikari-square.jpg"),
   assetUrl("guides/jr-hakata-shinkansen-gate.jpg"),
   assetUrl("guides/jr-kokura-shinkansen-gate.jpg"),
-  assetUrl("assets/app-v101.js"),
-  assetUrl("assets/app-v101.css"),
-  assetUrl("assets/github-app-v101.js"),
+  assetUrl("assets/app-v102.js"),
+  assetUrl("assets/app-v102.css"),
+  assetUrl("assets/github-app-v102.js"),
 ];
 
 self.addEventListener("install", (event) => {
